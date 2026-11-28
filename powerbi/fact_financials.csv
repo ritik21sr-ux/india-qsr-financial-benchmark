@@ -1,0 +1,316 @@
+company_key,period,metric,value_cr
+1,FY22,Sales,4396.0
+1,FY22,Expenses,3290.0
+1,FY22,Operating Profit,1106.0
+1,FY22,Other Income,26.0
+1,FY22,Interest,176.0
+1,FY22,Depreciation,393.0
+1,FY22,Profit before tax,563.0
+1,FY22,Net Profit,418.0
+1,FY22,Borrowings,2106.0
+1,FY22,Total Assets,4782.0
+1,FY22,Cash from Operations,930.0
+2,FY22,Sales,2084.0
+2,FY22,Expenses,1608.0
+2,FY22,Operating Profit,476.0
+2,FY22,Other Income,-3.0
+2,FY22,Interest,129.0
+2,FY22,Depreciation,221.0
+2,FY22,Profit before tax,123.0
+2,FY22,Net Profit,155.0
+2,FY22,Borrowings,1254.0
+2,FY22,Total Assets,2263.0
+2,FY22,Cash from Operations,451.0
+3,FY22,Sales,1722.0
+3,FY22,Expenses,1417.0
+3,FY22,Operating Profit,305.0
+3,FY22,Other Income,38.0
+3,FY22,Interest,78.0
+3,FY22,Depreciation,214.0
+3,FY22,Profit before tax,51.0
+3,FY22,Net Profit,46.0
+3,FY22,Borrowings,789.0
+3,FY22,Total Assets,2165.0
+3,FY22,Cash from Operations,395.0
+4,FY22,Sales,1576.0
+4,FY22,Expenses,1379.0
+4,FY22,Operating Profit,197.0
+4,FY22,Other Income,20.0
+4,FY22,Interest,83.0
+4,FY22,Depreciation,136.0
+4,FY22,Profit before tax,-2.0
+4,FY22,Net Profit,-2.0
+4,FY22,Borrowings,1055.0
+4,FY22,Total Assets,1798.0
+4,FY22,Cash from Operations,171.0
+5,FY22,Sales,1490.0
+5,FY22,Expenses,1394.0
+5,FY22,Operating Profit,97.0
+5,FY22,Other Income,-3.0
+5,FY22,Interest,95.0
+5,FY22,Depreciation,234.0
+5,FY22,Profit before tax,-235.0
+5,FY22,Net Profit,-235.0
+5,FY22,Borrowings,887.0
+5,FY22,Total Assets,2382.0
+5,FY22,Cash from Operations,69.0
+1,FY23,Sales,5158.0
+1,FY23,Expenses,4022.0
+1,FY23,Operating Profit,1136.0
+1,FY23,Other Income,40.0
+1,FY23,Interest,201.0
+1,FY23,Depreciation,486.0
+1,FY23,Profit before tax,489.0
+1,FY23,Net Profit,353.0
+1,FY23,Borrowings,2554.0
+1,FY23,Total Assets,5382.0
+1,FY23,Cash from Operations,1026.0
+2,FY23,Sales,2998.0
+2,FY23,Expenses,2341.0
+2,FY23,Operating Profit,657.0
+2,FY23,Other Income,12.0
+2,FY23,Interest,149.0
+2,FY23,Depreciation,278.0
+2,FY23,Profit before tax,242.0
+2,FY23,Net Profit,263.0
+2,FY23,Borrowings,1565.0
+2,FY23,Total Assets,2985.0
+2,FY23,Cash from Operations,637.0
+3,FY23,Sales,2266.0
+3,FY23,Expenses,1836.0
+3,FY23,Operating Profit,430.0
+3,FY23,Other Income,30.0
+3,FY23,Interest,87.0
+3,FY23,Depreciation,264.0
+3,FY23,Profit before tax,108.0
+3,FY23,Net Profit,233.0
+3,FY23,Borrowings,963.0
+3,FY23,Total Assets,2591.0
+3,FY23,Cash from Operations,382.0
+4,FY23,Sales,2278.0
+4,FY23,Expenses,1896.0
+4,FY23,Operating Profit,382.0
+4,FY23,Other Income,12.0
+4,FY23,Interest,93.0
+4,FY23,Depreciation,152.0
+4,FY23,Profit before tax,149.0
+4,FY23,Net Profit,112.0
+4,FY23,Borrowings,1203.0
+4,FY23,Total Assets,2099.0
+4,FY23,Cash from Operations,349.0
+5,FY23,Sales,2054.0
+5,FY23,Expenses,1943.0
+5,FY23,Operating Profit,112.0
+5,FY23,Other Income,36.0
+5,FY23,Interest,105.0
+5,FY23,Depreciation,284.0
+5,FY23,Profit before tax,-242.0
+5,FY23,Net Profit,-242.0
+5,FY23,Borrowings,1168.0
+5,FY23,Total Assets,2493.0
+5,FY23,Cash from Operations,124.0
+1,FY24,Sales,5655.0
+1,FY24,Expenses,4496.0
+1,FY24,Operating Profit,1159.0
+1,FY24,Other Income,211.0
+1,FY24,Interest,288.0
+1,FY24,Depreciation,598.0
+1,FY24,Profit before tax,485.0
+1,FY24,Net Profit,400.0
+1,FY24,Borrowings,4207.0
+1,FY24,Total Assets,8038.0
+1,FY24,Cash from Operations,1010.0
+2,FY24,Sales,3556.0
+2,FY24,Expenses,2991.0
+2,FY24,Operating Profit,565.0
+2,FY24,Other Income,18.0
+2,FY24,Interest,189.0
+2,FY24,Depreciation,391.0
+2,FY24,Profit before tax,4.0
+2,FY24,Net Profit,-10.0
+2,FY24,Borrowings,2906.0
+2,FY24,Total Assets,4932.0
+2,FY24,Cash from Operations,766.0
+3,FY24,Sales,2594.0
+3,FY24,Expenses,2132.0
+3,FY24,Operating Profit,462.0
+3,FY24,Other Income,33.0
+3,FY24,Interest,101.0
+3,FY24,Depreciation,324.0
+3,FY24,Profit before tax,70.0
+3,FY24,Net Profit,52.0
+3,FY24,Borrowings,1164.0
+3,FY24,Total Assets,2837.0
+3,FY24,Cash from Operations,449.0
+4,FY24,Sales,2392.0
+4,FY24,Expenses,2015.0
+4,FY24,Operating Profit,377.0
+4,FY24,Other Income,11.0
+4,FY24,Interest,110.0
+4,FY24,Depreciation,182.0
+4,FY24,Profit before tax,96.0
+4,FY24,Net Profit,69.0
+4,FY24,Borrowings,1363.0
+4,FY24,Total Assets,2286.0
+4,FY24,Cash from Operations,340.0
+5,FY24,Sales,2437.0
+5,FY24,Expenses,2195.0
+5,FY24,Operating Profit,242.0
+5,FY24,Other Income,18.0
+5,FY24,Interest,141.0
+5,FY24,Depreciation,356.0
+5,FY24,Profit before tax,-237.0
+5,FY24,Net Profit,-237.0
+5,FY24,Borrowings,1430.0
+5,FY24,Total Assets,2709.0
+5,FY24,Cash from Operations,346.0
+1,FY25,Sales,8104.0
+1,FY25,Expenses,6511.0
+1,FY25,Operating Profit,1594.0
+1,FY25,Other Income,22.0
+1,FY25,Interest,520.0
+1,FY25,Depreciation,795.0
+1,FY25,Profit before tax,301.0
+1,FY25,Net Profit,217.0
+1,FY25,Borrowings,4372.0
+1,FY25,Total Assets,8404.0
+1,FY25,Cash from Operations,1658.0
+2,FY25,Sales,4951.0
+2,FY25,Expenses,4112.0
+2,FY25,Operating Profit,839.0
+2,FY25,Other Income,33.0
+2,FY25,Interest,267.0
+2,FY25,Depreciation,592.0
+2,FY25,Profit before tax,13.0
+2,FY25,Net Profit,-7.0
+2,FY25,Borrowings,3188.0
+2,FY25,Total Assets,5339.0
+2,FY25,Cash from Operations,900.0
+3,FY25,Sales,2882.0
+3,FY25,Expenses,2405.0
+3,FY25,Operating Profit,477.0
+3,FY25,Other Income,22.0
+3,FY25,Interest,112.0
+3,FY25,Depreciation,364.0
+3,FY25,Profit before tax,23.0
+3,FY25,Net Profit,17.0
+3,FY25,Borrowings,1292.0
+3,FY25,Total Assets,3040.0
+3,FY25,Cash from Operations,508.0
+4,FY25,Sales,2491.0
+4,FY25,Expenses,2162.0
+4,FY25,Operating Profit,329.0
+4,FY25,Other Income,15.0
+4,FY25,Interest,127.0
+4,FY25,Depreciation,204.0
+4,FY25,Profit before tax,13.0
+4,FY25,Net Profit,12.0
+4,FY25,Borrowings,1623.0
+4,FY25,Total Assets,2608.0
+4,FY25,Cash from Operations,345.0
+5,FY25,Sales,2551.0
+5,FY25,Expenses,2282.0
+5,FY25,Operating Profit,268.0
+5,FY25,Other Income,31.0
+5,FY25,Interest,161.0
+5,FY25,Depreciation,371.0
+5,FY25,Profit before tax,-233.0
+5,FY25,Net Profit,-233.0
+5,FY25,Borrowings,1832.0
+5,FY25,Total Assets,3463.0
+5,FY25,Cash from Operations,350.0
+1,FY26,Sales,9513.0
+1,FY26,Expenses,7610.0
+1,FY26,Operating Profit,1902.0
+1,FY26,Other Income,91.0
+1,FY26,Interest,436.0
+1,FY26,Depreciation,959.0
+1,FY26,Profit before tax,599.0
+1,FY26,Net Profit,444.0
+1,FY26,Borrowings,4902.0
+1,FY26,Total Assets,9367.0
+1,FY26,Cash from Operations,1894.0
+2,FY26,Sales,5611.0
+2,FY26,Expenses,4752.0
+2,FY26,Operating Profit,860.0
+2,FY26,Other Income,31.0
+2,FY26,Interest,278.0
+2,FY26,Depreciation,670.0
+2,FY26,Profit before tax,-57.0
+2,FY26,Net Profit,-43.0
+2,FY26,Borrowings,3833.0
+2,FY26,Total Assets,6750.0
+2,FY26,Cash from Operations,927.0
+3,FY26,Sales,3125.0
+3,FY26,Expenses,2652.0
+3,FY26,Operating Profit,474.0
+3,FY26,Other Income,4.0
+3,FY26,Interest,123.0
+3,FY26,Depreciation,392.0
+3,FY26,Profit before tax,-37.0
+3,FY26,Net Profit,-32.0
+3,FY26,Borrowings,1417.0
+3,FY26,Total Assets,3255.0
+3,FY26,Cash from Operations,507.0
+4,FY26,Sales,2626.0
+4,FY26,Expenses,2281.0
+4,FY26,Operating Profit,345.0
+4,FY26,Other Income,66.0
+4,FY26,Interest,145.0
+4,FY26,Depreciation,226.0
+4,FY26,Profit before tax,40.0
+4,FY26,Net Profit,32.0
+4,FY26,Borrowings,1805.0
+4,FY26,Total Assets,2830.0
+4,FY26,Cash from Operations,352.0
+5,FY26,Sales,2823.0
+5,FY26,Expenses,2494.0
+5,FY26,Operating Profit,328.0
+5,FY26,Other Income,46.0
+5,FY26,Interest,189.0
+5,FY26,Depreciation,389.0
+5,FY26,Profit before tax,-204.0
+5,FY26,Net Profit,-204.0
+5,FY26,Borrowings,1967.0
+5,FY26,Total Assets,3382.0
+5,FY26,Cash from Operations,303.0
+1,TTM_Sep26,Sales,10106.0
+1,TTM_Sep26,Expenses,8120.0
+1,TTM_Sep26,Operating Profit,1986.0
+1,TTM_Sep26,Other Income,34.0
+1,TTM_Sep26,Interest,453.0
+1,TTM_Sep26,Depreciation,1033.0
+1,TTM_Sep26,Profit before tax,535.0
+1,TTM_Sep26,Net Profit,367.0
+2,TTM_Sep26,Sales,5978.0
+2,TTM_Sep26,Expenses,5040.0
+2,TTM_Sep26,Operating Profit,938.0
+2,TTM_Sep26,Other Income,39.0
+2,TTM_Sep26,Interest,276.0
+2,TTM_Sep26,Depreciation,703.0
+2,TTM_Sep26,Profit before tax,-2.0
+2,TTM_Sep26,Net Profit,0.0
+3,TTM_Sep26,Sales,3385.0
+3,TTM_Sep26,Expenses,2860.0
+3,TTM_Sep26,Operating Profit,525.0
+3,TTM_Sep26,Other Income,-1.0
+3,TTM_Sep26,Interest,128.0
+3,TTM_Sep26,Depreciation,402.0
+3,TTM_Sep26,Profit before tax,-5.0
+3,TTM_Sep26,Net Profit,-5.0
+4,TTM_Sep26,Sales,2808.0
+4,TTM_Sep26,Expenses,2438.0
+4,TTM_Sep26,Operating Profit,371.0
+4,TTM_Sep26,Other Income,17.0
+4,TTM_Sep26,Interest,153.0
+4,TTM_Sep26,Depreciation,236.0
+4,TTM_Sep26,Profit before tax,-1.0
+4,TTM_Sep26,Net Profit,2.0
+5,TTM_Sep26,Sales,3089.0
+5,TTM_Sep26,Expenses,2694.0
+5,TTM_Sep26,Operating Profit,395.0
+5,TTM_Sep26,Other Income,58.0
+5,TTM_Sep26,Interest,197.0
+5,TTM_Sep26,Depreciation,408.0
+5,TTM_Sep26,Profit before tax,-152.0
+5,TTM_Sep26,Net Profit,-152.0

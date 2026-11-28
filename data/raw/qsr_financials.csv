@@ -1,0 +1,56 @@
+company,ticker,brands,metric,FY22,FY23,FY24,FY25,FY26,TTM_Sep26
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Sales,4396,5158,5655,8104,9513,10106
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Expenses,3290,4022,4496,6511,7610,8120
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Operating Profit,1106,1136,1159,1594,1902,1986
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Other Income,26,40,211,22,91,34
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Interest,176,201,288,520,436,453
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Depreciation,393,486,598,795,959,1033
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Profit before tax,563,489,485,301,599,535
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Net Profit,418,353,400,217,444,367
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Borrowings,2106,2554,4207,4372,4902,
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Total Assets,4782,5382,8038,8404,9367,
+Jubilant FoodWorks,JUBLFOOD,"Domino's, Popeyes",Cash from Operations,930,1026,1010,1658,1894,
+Devyani International,DEVYANI,"KFC, Pizza Hut",Sales,2084,2998,3556,4951,5611,5978
+Devyani International,DEVYANI,"KFC, Pizza Hut",Expenses,1608,2341,2991,4112,4752,5040
+Devyani International,DEVYANI,"KFC, Pizza Hut",Operating Profit,476,657,565,839,860,938
+Devyani International,DEVYANI,"KFC, Pizza Hut",Other Income,-3,12,18,33,31,39
+Devyani International,DEVYANI,"KFC, Pizza Hut",Interest,129,149,189,267,278,276
+Devyani International,DEVYANI,"KFC, Pizza Hut",Depreciation,221,278,391,592,670,703
+Devyani International,DEVYANI,"KFC, Pizza Hut",Profit before tax,123,242,4,13,-57,-2
+Devyani International,DEVYANI,"KFC, Pizza Hut",Net Profit,155,263,-10,-7,-43,0
+Devyani International,DEVYANI,"KFC, Pizza Hut",Borrowings,1254,1565,2906,3188,3833,
+Devyani International,DEVYANI,"KFC, Pizza Hut",Total Assets,2263,2985,4932,5339,6750,
+Devyani International,DEVYANI,"KFC, Pizza Hut",Cash from Operations,451,637,766,900,927,
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Sales,1722,2266,2594,2882,3125,3385
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Expenses,1417,1836,2132,2405,2652,2860
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Operating Profit,305,430,462,477,474,525
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Other Income,38,30,33,22,4,-1
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Interest,78,87,101,112,123,128
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Depreciation,214,264,324,364,392,402
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Profit before tax,51,108,70,23,-37,-5
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Net Profit,46,233,52,17,-32,-5
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Borrowings,789,963,1164,1292,1417,
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Total Assets,2165,2591,2837,3040,3255,
+Sapphire Foods India,SAPPHIRE,"KFC, Pizza Hut",Cash from Operations,395,382,449,508,507,
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Sales,1576,2278,2392,2491,2626,2808
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Expenses,1379,1896,2015,2162,2281,2438
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Operating Profit,197,382,377,329,345,371
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Other Income,20,12,11,15,66,17
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Interest,83,93,110,127,145,153
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Depreciation,136,152,182,204,226,236
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Profit before tax,-2,149,96,13,40,-1
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Net Profit,-2,112,69,12,32,2
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Borrowings,1055,1203,1363,1623,1805,
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Total Assets,1798,2099,2286,2608,2830,
+Westlife Foodworld,WESTLIFE,McDonald's (West & South India),Cash from Operations,171,349,340,345,352,
+Restaurant Brands Asia,RBA,Burger King India,Sales,1490,2054,2437,2551,2823,3089
+Restaurant Brands Asia,RBA,Burger King India,Expenses,1394,1943,2195,2282,2494,2694
+Restaurant Brands Asia,RBA,Burger King India,Operating Profit,97,112,242,268,328,395
+Restaurant Brands Asia,RBA,Burger King India,Other Income,-3,36,18,31,46,58
+Restaurant Brands Asia,RBA,Burger King India,Interest,95,105,141,161,189,197
+Restaurant Brands Asia,RBA,Burger King India,Depreciation,234,284,356,371,389,408
+Restaurant Brands Asia,RBA,Burger King India,Profit before tax,-235,-242,-237,-233,-204,-152
+Restaurant Brands Asia,RBA,Burger King India,Net Profit,-235,-242,-237,-233,-204,-152
+Restaurant Brands Asia,RBA,Burger King India,Borrowings,887,1168,1430,1832,1967,
+Restaurant Brands Asia,RBA,Burger King India,Total Assets,2382,2493,2709,3463,3382,
+Restaurant Brands Asia,RBA,Burger King India,Cash from Operations,69,124,346,350,303,

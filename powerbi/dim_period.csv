@@ -1,0 +1,7 @@
+period,period_sort,period_type,period_end
+FY22,1,Fiscal year,2022-03-31
+FY23,2,Fiscal year,2023-03-31
+FY24,3,Fiscal year,2024-03-31
+FY25,4,Fiscal year,2025-03-31
+FY26,5,Fiscal year,2026-03-31
+TTM_Sep26,6,Trailing 12 months,2026-09-30

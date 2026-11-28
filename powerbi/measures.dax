@@ -1,0 +1,41 @@
+// India QSR Financial Benchmark - DAX measure library
+// Model: fact_financials[company_key] -> dim_company[company_key]; fact_financials[period] -> dim_period[period]
+// Load dim_company.csv, dim_period.csv, fact_financials.csv from this folder. Sort dim_period[period] by period_sort.
+
+Amount (Rs cr) = SUM ( fact_financials[value_cr] )
+
+Sales = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Sales" )
+EBITDA = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Operating Profit" )
+Depreciation = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Depreciation" )
+Interest = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Interest" )
+PBT = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Profit before tax" )
+Net Profit = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Net Profit" )
+Borrowings = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Borrowings" )
+Total Assets = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Total Assets" )
+Cash from Ops = CALCULATE ( [Amount (Rs cr)], fact_financials[metric] = "Cash from Operations" )
+
+EBITDA Margin % = DIVIDE ( [EBITDA], [Sales] )
+Net Margin % = DIVIDE ( [Net Profit], [Sales] )
+Dep + Interest % Sales = DIVIDE ( [Depreciation] + [Interest], [Sales] )
+Interest Cover (x) = DIVIDE ( [PBT] + [Interest], [Interest] )
+Debt to Assets % = DIVIDE ( [Borrowings], [Total Assets] )
+Cash Conversion % = DIVIDE ( [Cash from Ops], [EBITDA] )
+
+Sales Prior Year =
+VAR CurSort = SELECTEDVALUE ( dim_period[period_sort] )
+RETURN
+    CALCULATE ( [Sales], FILTER ( ALL ( dim_period ), dim_period[period_sort] = CurSort - 1 && dim_period[period_type] = "Fiscal year" ) )
+
+Sales Growth % =
+IF ( SELECTEDVALUE ( dim_period[period_type] ) = "Fiscal year", DIVIDE ( [Sales] - [Sales Prior Year], [Sales Prior Year] ) )
+
+Sales CAGR FY22-FY26 =
+VAR S22 = CALCULATE ( [Sales], dim_period[period] = "FY22" )
+VAR S26 = CALCULATE ( [Sales], dim_period[period] = "FY26" )
+RETURN IF ( S22 > 0, ( S26 / S22 ) ^ ( 1 / 4 ) - 1 )
+
+EBITDA Margin Rank =
+RANKX ( ALL ( dim_company ), [EBITDA Margin %], , DESC, DENSE )
+
+Interest Cover Flag =
+IF ( [Interest Cover (x)] < 1.5, "Watch", "OK" )
