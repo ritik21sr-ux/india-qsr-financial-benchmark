@@ -37,7 +37,6 @@ Built with **Excel (live formula model + scenario switch), SQL (DuckDB), Python 
 | `python/build.py` | One script rebuilds every CSV, chart, the Excel model and the Power BI tables |
 | `outputs/` | Ratio tables and the result of every SQL query |
 | `powerbi/` | Star schema (`dim_company`, `dim_period`, `fact_financials`) and `measures.dax` |
-| `INTERVIEW_NOTES.md` | How to walk an interviewer through the project in 60 seconds |
 
 ## Controls
 
